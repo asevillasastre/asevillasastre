@@ -17,13 +17,15 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
   <img src="https://img.shields.io/badge/Multi--objective_Optimisation-7851A9?style=for-the-badge" alt="Multi-objective Optimisation"/>
 </p>
 
-### Programming Languages
-
 <p align="left">
   <a href="https://www.gams.com/" target="_blank">
     <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
   </a>
 </p>
+
+
+### Programming Languages
+
 
 <p align="left">
   <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="40"/></a>&nbsp;&nbsp;&nbsp;
