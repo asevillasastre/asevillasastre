@@ -1,20 +1,55 @@
-<h1 align="center">Mathematical Engineer</h1>
-<h3 align="center">Operational Researcher | Python Programmer | Data Analyst</h3>
+# Antonio Sevilla Sastre
 
-- 🔭 I’m currently working on [MAPAL Software](https://mapal-os.com/es/)
+### Mathematical Engineer | Operations Research Analyst
 
-- 🌱 I’m currently learning **GAMS, Python, R, C#**
+I develop mathematical models, optimisation algorithms and data-driven solutions to complex problems. My work combines mathematical programming, software development and quantitative analysis, with applications in workforce planning, humanitarian logistics and disaster risk management.
 
-- 👨‍💻 All of my projects are available at [https://github.com/asevillasastre](https://github.com/asevillasastre)
+**Currently:** Operations Research Analyst at [MAPAL Software Group](https://mapal-os.com/es/)
 
-- 📫 How to reach me **asevillasastre@gmail.com**
+**Focus areas:** Mathematical Optimisation · Operations Research · Data Analysis · Humanitarian Logistics
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/asevillasastre/](https://www.linkedin.com/in/asevillasastre/)
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+### Navigation
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/asevillasastre" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="asevillasastre" height="30" width="40" /></a>
-</p>
+[Selected Projects](#selected-projects) · [Technical Skills](#technical-skills) · [Portfolio](https://portfolio.asevillasastre.com) · [LinkedIn](https://www.linkedin.com/in/asevillasastre/) · [Contact](mailto:asevillasastre@gmail.com)
+
+---
+
+### Selected Projects
+
+- **[Wildland Fire Simulation — Valle de Iruelas](https://github.com/asevillasastre/UCM-UPM-Wildland-fire-simulation-Valle-de-Iruelas)** — Mathematical modelling and simulation of wildland fire spread.
+- **[Generative Art](https://github.com/asevillasastre/Generative-art)** — Algorithmic and computational approaches to visual art.
+- **[Mathematical Modelling Contest](https://github.com/asevillasastre/Accenture-IMI-II-Modeling-Contest)** — A heuristic algorithm for finding combinations of operations on prime numbers to reach a target value.
+
+[Explore all repositories](https://github.com/asevillasastre?tab=repositories) · [Visit my portfolio](https://portfolio.asevillasastre.com)
+
+---
+
+### Technical Skills
+
+**Programming and data**
+
+Python · SQL · R · C · Fortran · MATLAB
+
+**Mathematical optimisation**
+
+GAMS · Mathematical Programming · Heuristics · Combinatorial Optimisation
+
+**Data and geospatial analysis**
+
+Pandas · NumPy · PostgreSQL · QGIS · ArcGIS · Google Earth Engine
+
+**Tools**
+
+Git · Jupyter · LaTeX
+
+---
+
+### About this code
+
+The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. I write the implementations myself rather than relying on AI-generated code.
+
+---
+
+**Website:** [portfolio.asevillasastre.com](https://portfolio.asevillasastre.com) · **LinkedIn:** [Antonio Sevilla Sastre](https://www.linkedin.com/in/asevillasastre/) · **Email:** [asevillasastre@gmail.com](mailto:asevillasastre@gmail.com)
