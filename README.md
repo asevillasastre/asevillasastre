@@ -6,8 +6,6 @@ I combine mathematical modelling, data analysis and optimisation to solve comple
 
 The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. I write the implementations myself rather than relying on AI-generated code.
 
----
-
 ## Technologies and Tools
 
 ### Optimisation and Mathematical Modelling
@@ -66,9 +64,5 @@ The code showcased here is intended to demonstrate my own programming, mathemati
   <a href="https://jupyter.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="40"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.latex-project.org/" target="_blank"><img src="https://cdn.simpleicons.org/latex/008080" alt="LaTeX" width="40" height="40"/></a>
 </p>
-
----
-
-## About This Code
 
 
