@@ -19,11 +19,10 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2F6DB3?style=for-the-badge" alt="Mixed-Integer Linear Programming"/>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Stochastic_Optimisation-287D8E?style=for-the-badge" alt="Stochastic Optimisation"/>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Multi--objective_Optimisation-6A5ACD?style=for-the-badge" alt="Multi-objective Optimisation"/>
+  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=for-the-badge" alt="Mixed-Integer Linear Programming"/>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=for-the-badge" alt="Stochastic Optimisation"/>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Multi--objective_Optimisation-7851A9?style=for-the-badge" alt="Multi-objective Optimisation"/>
 </p>
-
 
 ### Programming Languages
 
