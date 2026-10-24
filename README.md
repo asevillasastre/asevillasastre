@@ -71,5 +71,3 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 
 The code published here showcases my programming, mathematical reasoning and problem-solving skills. I develop and implement solutions to mathematical and computational problems, with an emphasis on optimisation, data analysis and practical applications.
 
----
-
