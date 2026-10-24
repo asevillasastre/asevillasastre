@@ -11,20 +11,19 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 ### Optimisation and Mathematical Modelling
 
 
-
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-MILP-2F6DB3?style=for-the-badge" alt="Mixed-Integer Linear Programming" height="28"/> &nbsp;
-  <img src="https://img.shields.io/badge/Stochastic_Optimisation-Scenarios-287D8E?style=for-the-badge" alt="Stochastic Optimisation" height="28"/> &nbsp;
-  <img src="https://img.shields.io/badge/Multi--objective_Optimisation-Pareto-6A5ACD?style=for-the-badge" alt="Multi-objective Optimisation" height="28"/>
-</p>
-
-
 <p align="left">
   <a href="https://www.gams.com/" target="_blank">
     <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
   </a>
 </p>
+
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2F6DB3?style=for-the-badge" alt="Mixed-Integer Linear Programming"/>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Stochastic_Optimisation-287D8E?style=for-the-badge" alt="Stochastic Optimisation"/>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Multi--objective_Optimisation-6A5ACD?style=for-the-badge" alt="Multi-objective Optimisation"/>
+</p>
+
 
 ### Programming Languages
 
