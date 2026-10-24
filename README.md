@@ -14,7 +14,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
 
 ### Programming Languages
 
@@ -25,7 +25,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 <a href="https://fortran-lang.org/"><img src="https://skillicons.dev/icons?i=fortran" height="40" alt="Fortran"/></a>
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="middle">
 
 ### Libraries and Databases
 
@@ -37,7 +37,27 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="middle">
+
+### Optimisation and Mathematical Modelling
+
+<table border="0" cellpadding="4" cellspacing="0">
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://www.gams.com/">
+        <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
+      </a>
+    </td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/><br/>
+      <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/><br/>
+      <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
+    </td>
+  </tr>
+</table>
+
+</td>
+<td width="50%" align="center" valign="middle">
 
 ### GIS and Remote Sensing
 
@@ -47,7 +67,9 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" height="40" alt="LEOWorks"/></a>
 
 </td>
-<td width="50%" align="center" valign="top">
+</tr>
+<tr>
+<td colspan="2" align="center" valign="middle">
 
 ### Development and Documentation
 
