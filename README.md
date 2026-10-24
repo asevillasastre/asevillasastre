@@ -41,7 +41,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
   <a href="https://www.microsoft.com/microsoft-365/excel" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" alt="Microsoft Excel" height="40"/></a>
 </p>
 
-### Geospatial Analysis and Remote Sensing
+### GIS and Remote Sensing
 
 <p align="left">
   <a href="https://qgis.org/" target="_blank"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" alt="QGIS" width="40" height="40"/></a>&nbsp;&nbsp;&nbsp;
