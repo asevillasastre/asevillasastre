@@ -12,9 +12,10 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 
 
 
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-MILP-2F6DB3?style=for-the-badge" alt="Mixed-Integer Linear Programming" height="28"/>&nbsp;
-  <img src="https://img.shields.io/badge/Stochastic_Optimisation-Scenarios-287D8E?style=for-the-badge" alt="Stochastic Optimisation" height="28"/>&nbsp;
+  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-MILP-2F6DB3?style=for-the-badge" alt="Mixed-Integer Linear Programming" height="28"/> &nbsp;
+  <img src="https://img.shields.io/badge/Stochastic_Optimisation-Scenarios-287D8E?style=for-the-badge" alt="Stochastic Optimisation" height="28"/> &nbsp;
   <img src="https://img.shields.io/badge/Multi--objective_Optimisation-Pareto-6A5ACD?style=for-the-badge" alt="Multi-objective Optimisation" height="28"/>
 </p>
 
