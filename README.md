@@ -12,19 +12,18 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 
 
 <p align="left">
-  <a href="https://www.gams.com/" target="_blank">
-    <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
-  </a>
-</p>
-
-
-<p align="left">
   <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=for-the-badge" alt="Mixed-Integer Linear Programming"/>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=for-the-badge" alt="Stochastic Optimisation"/>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Multi--objective_Optimisation-7851A9?style=for-the-badge" alt="Multi-objective Optimisation"/>
 </p>
 
 ### Programming Languages
+
+<p align="left">
+  <a href="https://www.gams.com/" target="_blank">
+    <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
+  </a>
+</p>
 
 <p align="left">
   <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="40"/></a>&nbsp;&nbsp;&nbsp;
