@@ -10,9 +10,9 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 
 ### Optimisation and Mathematical Modelling
 
-![Mixed-Integer Linear Programming](https://img.shields.io/badge/Mixed--Integer_Linear_Programming-MILP-2F6DB3?style=flat)
-![Stochastic Optimisation](https://img.shields.io/badge/Stochastic_Optimisation-Scenarios-287D8E?style=flat)
-![Multi-objective Optimisation](https://img.shields.io/badge/Multi--objective_Optimisation-Pareto-6A5ACD?style=flat)
+<img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-365A7A?style=for-the-badge" alt="Mixed-Integer Linear Programming"/>
+<img src="https://img.shields.io/badge/Stochastic_Optimisation-365A7A?style=for-the-badge" alt="Stochastic Optimisation"/>
+<img src="https://img.shields.io/badge/Multi--objective_Optimisation-365A7A?style=for-the-badge" alt="Multi-objective Optimisation"/>
 
 <p align="left">
   <a href="https://www.gams.com/" target="_blank">
@@ -42,9 +42,10 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 ### Geospatial Analysis and Remote Sensing
 
 <p align="left">
-  <a href="https://qgis.org/" target="_blank"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" alt="QGIS" width="40" height="40"/></a>
+  <a href="https://qgis.org/" target="_blank"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis-icon-60x60.png" alt="QGIS" width="40" height="40"/></a>
   <a href="https://www.arcgis.com/" target="_blank"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" alt="ArcGIS" height="40"/></a>
   <a href="https://earthengine.google.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" alt="Google Earth Engine" height="40"/></a>
+  <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html" target="_blank"><img src="https://img.shields.io/badge/LEOWorks-Remote_Sensing-365A7A?style=for-the-badge" alt="LEOWorks — Remote Sensing"/></a>
 </p>
 
 ### Development and Documentation
@@ -52,7 +53,7 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 <p align="left">
   <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="40"/></a>
   <a href="https://jupyter.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="40"/></a>
-  <a href="https://www.latex-project.org/" target="_blank"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/LaTeX%20logo.svg" alt="LaTeX" height="30"/></a>
+  <a href="https://www.latex-project.org/" target="_blank"><img src="https://cdn.simpleicons.org/latex/008080" alt="LaTeX" width="40" height="40"/></a>
 </p>
 
 ---
