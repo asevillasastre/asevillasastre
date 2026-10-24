@@ -1,7 +1,6 @@
 # Antonio Sevilla Sastre
 
-### Mathematical Engineer | Operations Research & Data Analysis
-### Disaster Risk Management | Humanitarian Logistics
+### Mathematical Engineer | Operations Research & Data Analysis | Disaster Risk Management & Humanitarian Logistics
 
 I combine mathematical modelling, data analysis and optimisation to solve complex problems and support data-driven decision-making. My experience spans workforce planning and analytics in the private sector, as well as disaster risk management and humanitarian logistics, including disaster data management and humanitarian aid prepositioning optimisation in Mozambique.
 
