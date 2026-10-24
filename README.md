@@ -6,8 +6,6 @@ I combine mathematical modelling, data analysis and optimisation to solve comple
 
 The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. I write the implementations myself rather than relying on AI-generated code.
 
-## Technologies and Tools
-
 ### Optimisation and Mathematical Modelling
 
 
