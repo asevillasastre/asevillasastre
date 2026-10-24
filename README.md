@@ -36,15 +36,16 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
   <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="40"></a>&nbsp;
   <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" height="40"></a>&nbsp;
   <a href="https://numpy.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" height="40"></a>&nbsp;
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"></a>
+  <a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel"></a>
 </p>
 
 ### Geospatial Analysis
 
 <p align="left">
-  <a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/qgis/qgis-original.svg" alt="QGIS" height="40"></a>&nbsp;
+  <a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/svg/logos/qgis-logo.svg" alt="QGIS" height="40"></a>&nbsp;
   <a href="https://www.esri.com/en-us/arcgis/about-arcgis/overview"><img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge" alt="ArcGIS"></a>&nbsp;
-  <a href="https://earthengine.google.com/"><img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" alt="Google Earth Engine"></a>
+  <a href="https://earthengine.google.com/"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" alt="Google Earth Engine" height="40"></a>&nbsp;
+  <a href="https://www.esa.int/"><img src="https://img.shields.io/badge/LEOWorks-64748B?style=for-the-badge" alt="LEOWorks"></a>
 </p>
 
 ### Tools
@@ -52,8 +53,19 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 <p align="left">
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="40"></a>&nbsp;
   <a href="https://jupyter.org/"><img src="https://skillicons.dev/icons?i=jupyter" alt="Jupyter" height="40"></a>&nbsp;
-  <a href="https://www.latex-project.org/"><img src="https://skillicons.dev/icons?i=latex" alt="LaTeX" height="40"></a>
+  <a href="https://www.latex-project.org/"><img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX"></a>
 </p>
+
+---
+
+## Languages
+
+- **Spanish:** Native
+- **English:** C1
+- **Portuguese:** B2
+- **French:** A1
+
+---
 
 ## About this code
 
