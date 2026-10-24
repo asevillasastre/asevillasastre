@@ -4,7 +4,7 @@
 
 I combine mathematical modelling, data analysis and optimisation to solve complex problems and support data-driven decision-making. My experience spans workforce planning and analytics in the private sector, as well as disaster risk management and humanitarian logistics, including disaster data management and humanitarian aid prepositioning optimisation in Mozambique.
 
-The code published here showcases my programming, mathematical reasoning and problem-solving skills. I develop and implement solutions to mathematical and computational problems, with an emphasis on optimisation, data analysis and practical applications.
+The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. I write the implementations myself rather than relying on AI-generated code.
 
 ---
 
