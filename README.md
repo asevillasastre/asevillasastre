@@ -10,21 +10,10 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 
 
 
-### Optimisation and Mathematical Modelling
 
-<p align="left">
-  <a href="https://www.gams.com/">
-    <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="40"/>
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>
-  <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>
-  <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
+<table style="border: none; background-color: transparent;">
+  <tr style="border: none; background-color: transparent;">
+    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
       <h3>Programming Languages</h3>
       <p>
         <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="35" alt="Python"/></a>&nbsp;&nbsp;
@@ -34,7 +23,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
         <a href="https://fortran-lang.org/"><img src="https://skillicons.dev/icons?i=fortran" height="35" alt="Fortran"/></a>
       </p>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
       <h3>Libraries and Databases</h3>
       <p>
         <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="35" alt="pandas"/></a>&nbsp;&nbsp;
@@ -44,8 +33,8 @@ The code showcased here is intended to demonstrate my own programming, mathemati
       </p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
+  <tr style="border: none; background-color: transparent;">
+    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
       <h3>GIS and Remote Sensing</h3>
       <p>
         <a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" width="35" height="35" alt="QGIS"/></a>&nbsp;&nbsp;
@@ -54,7 +43,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
         <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" width="35" height="35" alt="LEOWorks"/></a>
       </p>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
       <h3>Development and Documentation</h3>
       <p>
         <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="35" alt="Git"/></a>&nbsp;&nbsp;
