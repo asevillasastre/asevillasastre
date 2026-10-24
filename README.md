@@ -42,7 +42,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
   <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" alt="LEOWorks — ESA" width="35" height="35"/></a>
 </p>
 
-### Development and Documentation
+#### Development and Documentation
 
 <p align="left">
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="35"/></a>&nbsp;&nbsp;
