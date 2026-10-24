@@ -11,48 +11,38 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 
 
 
-<table style="border: none; background-color: transparent;">
-  <tr style="border: none; background-color: transparent;">
-    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
-      <h3>Programming Languages</h3>
-      <p>
-        <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="35" alt="Python"/></a>&nbsp;&nbsp;
-        <a href="https://www.r-project.org/"><img src="https://skillicons.dev/icons?i=r" height="35" alt="R"/></a>&nbsp;&nbsp;
-        <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="35" alt="MATLAB"/></a>&nbsp;&nbsp;
-        <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="35" alt="C"/></a>&nbsp;&nbsp;
-        <a href="https://fortran-lang.org/"><img src="https://skillicons.dev/icons?i=fortran" height="35" alt="Fortran"/></a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
-      <h3>Libraries and Databases</h3>
-      <p>
-        <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="35" alt="pandas"/></a>&nbsp;&nbsp;
-        <a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="35" alt="NumPy"/></a>&nbsp;&nbsp;
-        <a href="https://www.postgresql.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="35" alt="PostgreSQL"/></a>&nbsp;&nbsp;
-        <a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="35" alt="Excel"/></a>
-      </p>
-    </td>
-  </tr>
-  <tr style="border: none; background-color: transparent;">
-    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
-      <h3>GIS and Remote Sensing</h3>
-      <p>
-        <a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" width="35" height="35" alt="QGIS"/></a>&nbsp;&nbsp;
-        <a href="https://www.arcgis.com/"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" height="35" alt="ArcGIS"/></a>&nbsp;&nbsp;
-        <a href="https://earthengine.google.com/"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" height="35" alt="Google Earth Engine"/></a>&nbsp;&nbsp;
-        <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" width="35" height="35" alt="LEOWorks"/></a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top" style="border: none; background-color: transparent;">
-      <h3>Development and Documentation</h3>
-      <p>
-        <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="35" alt="Git"/></a>&nbsp;&nbsp;
-        <a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="35" alt="Jupyter"/></a>&nbsp;&nbsp;
-        <a href="https://www.latex-project.org/"><img src="https://cdn.simpleicons.org/latex/008080" width="35" height="35" alt="LaTeX"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
+
+<div align="center">
+
+### Programming Languages
+
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="35" alt="Python"/></a>&nbsp;&nbsp;
+<a href="https://www.r-project.org/"><img src="https://skillicons.dev/icons?i=r" height="35" alt="R"/></a>&nbsp;&nbsp;
+<a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="35" alt="MATLAB"/></a>&nbsp;&nbsp;
+<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="35" alt="C"/></a>&nbsp;&nbsp;
+<a href="https://fortran-lang.org/"><img src="https://skillicons.dev/icons?i=fortran" height="35" alt="Fortran"/></a>
+
+### Libraries and Databases
+
+<a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="35" alt="pandas"/></a>&nbsp;&nbsp;
+<a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="35" alt="NumPy"/></a>&nbsp;&nbsp;
+<a href="https://www.postgresql.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="35" alt="PostgreSQL"/></a>&nbsp;&nbsp;
+<a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="35" alt="Excel"/></a>
+
+### GIS and Remote Sensing
+
+<a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" width="35" height="35" alt="QGIS"/></a>&nbsp;&nbsp;
+<a href="https://www.arcgis.com/"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" height="35" alt="ArcGIS"/></a>&nbsp;&nbsp;
+<a href="https://earthengine.google.com/"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" height="35" alt="Google Earth Engine"/></a>&nbsp;&nbsp;
+<a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" width="35" height="35" alt="LEOWorks"/></a>
+
+### Development and Documentation
+
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="35" alt="Git"/></a>&nbsp;&nbsp;
+<a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="35" alt="Jupyter"/></a>&nbsp;&nbsp;
+<a href="https://www.latex-project.org/"><img src="https://cdn.simpleicons.org/latex/008080" width="35" height="35" alt="LaTeX"/></a>
+
+</div>
 
 
 
