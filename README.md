@@ -5,7 +5,11 @@ I combine mathematical modelling, data analysis and optimisation to solve comple
 The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. While I use AI tools in other contexts, **the code in these repositories is written by me, not AI-generated**, reflecting my own understanding and implementation of the solutions.
 
 #### Optimisation and Mathematical Modelling
-<div align="left"><img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/> <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/> <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/><br/><a href="https://www.gams.com/"><img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="40"/></a></div>
+<div align="left">
+  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/> <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/> <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
+  <br/><br/>
+  <a href="https://www.gams.com/"><img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="40"/></a>
+</div>
 
 #### Programming Languages
 <div align="left"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.r-project.org/"><img src="https://skillicons.dev/icons?i=r" alt="R" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" alt="C" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://fortran-lang.org/"><img src="https://skillicons.dev/icons?i=fortran" alt="Fortran" height="40"/></a></div>
