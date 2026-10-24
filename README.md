@@ -6,7 +6,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 
 #### Optimisation and Mathematical Modelling
 <div align="left">
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.gams.com/"><img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="40" align="middle"/></a>
+  <a href="https://www.gams.com/"><img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="40" align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming" align="middle"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation" align="middle"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation" align="middle"/>
 </div>
 
 #### Programming Languages
