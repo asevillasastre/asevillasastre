@@ -4,17 +4,17 @@ I combine mathematical modelling, data analysis and optimisation to solve comple
 
 The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. While I use AI tools in other contexts, **the code in these repositories is written by me, not AI-generated**, reflecting my own understanding and implementation of the solutions.
 
-### Optimisation and Mathematical Modelling
+#### Optimisation and Mathematical Modelling
 
 <p align="left">
-  <img src="https://img.shields.io/badge/MILP-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>
+  <img src="https://img.shields.io/badge/Mixed-Integer Linear Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>
   <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>
   <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
   <br/>
   <a href="https://www.gams.com/" target="_blank"><img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="35"/></a>
 </p>
 
-### Programming Languages
+#### Programming Languages
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="35"/></a>&nbsp;&nbsp;
@@ -24,7 +24,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
   <a href="https://fortran-lang.org/"><img src="https://skillicons.dev/icons?i=fortran" alt="Fortran" height="35"/></a>
 </p>
 
-### Libraries and Databases
+#### Libraries and Databases
 
 <p align="left">
   <a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" height="35"/></a>&nbsp;&nbsp;
@@ -33,7 +33,7 @@ The code showcased here is intended to demonstrate my own programming, mathemati
   <a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" alt="Microsoft Excel" height="35"/></a>
 </p>
 
-### GIS and Remote Sensing
+#### GIS and Remote Sensing
 
 <p align="left">
   <a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" alt="QGIS" width="35" height="35"/></a>&nbsp;&nbsp;
