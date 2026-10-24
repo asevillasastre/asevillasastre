@@ -6,16 +6,20 @@ I combine mathematical modelling, data analysis and optimisation to solve comple
 
 The code showcased here is intended to demonstrate my own programming, mathematical reasoning and problem-solving skills. While I use AI tools in other contexts, **the code in these repositories is written by me, not AI-generated**, reflecting my own understanding and implementation of the solutions.
 
+
 ### Optimisation and Mathematical Modelling
 
-<p align="left">
+<div align="left">
   <a href="https://www.gams.com/" target="_blank">
     <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
   </a>
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>&nbsp;
-  <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>&nbsp;
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>
+  &nbsp;
   <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
-</p>
+</div>
 
 
 ### Programming Languages
