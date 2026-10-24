@@ -9,15 +9,12 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 ### Optimisation and Mathematical Modelling
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>&nbsp;
-  <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>&nbsp;
-  <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
-</p>
-
-<p align="left">
   <a href="https://www.gams.com/" target="_blank">
     <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
   </a>
+  <img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-2E8B57?style=flat" alt="Mixed-Integer Linear Programming"/>&nbsp;
+  <img src="https://img.shields.io/badge/Stochastic_Optimisation-2878B5?style=flat" alt="Stochastic Optimisation"/>&nbsp;
+  <img src="https://img.shields.io/badge/Multi--Objective_Optimisation-7851A9?style=flat" alt="Multi-objective Optimisation"/>
 </p>
 
 
