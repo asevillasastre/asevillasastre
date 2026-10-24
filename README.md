@@ -50,7 +50,8 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
   <a href="https://www.arcgis.com/" target="_blank"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" alt="ArcGIS" height="40"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://earthengine.google.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" alt="Google Earth Engine" height="40"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.esa.int/">
-  <img src="https://www.gisandbeers.com/wp-content/uploads/2016/08/LEOWorks-pix.jpg" width="40" height="40" alt="LEOWorks"/>
+  <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg"
+       width="40" height="40" alt="ESA"/>
 </a>
 </p>
 
