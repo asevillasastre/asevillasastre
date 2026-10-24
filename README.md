@@ -21,6 +21,7 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 ### Programming Languages
 
 <p align="left">
+  <img src="https://gams.com/img/gams_logo_text_left_align.png" alt="GAMS" height="45"/>
   <img src="https://skillicons.dev/icons?i=python" alt="Python" height="45"/>
   <img src="https://skillicons.dev/icons?i=r" alt="R" height="45"/>
   <img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB" height="45"/>
@@ -34,12 +35,14 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/excel/excel-original.svg" alt="Microsoft Excel" height="45"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg" alt="Microsoft Excel" height="45"/>
 </p>
 
 ### Geospatial Analysis and Remote Sensing
 
 <p align="left">
+  <img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/svg/logos/qgis-logo.svg"
+     alt="QGIS" width="80" height="30"/>
   <img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/svg/logos/qgis-logo.svg" alt="QGIS" height="45"/>
   <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" alt="ArcGIS" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" alt="Google Earth Engine" height="45"/>
