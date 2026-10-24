@@ -10,10 +10,10 @@ I develop mathematical models, optimisation algorithms and data-driven solutions
 
 ### Optimisation and Mathematical Modelling
 
-<img src="https://img.shields.io/badge/Combinatorial_Optimisation-365A7A?style=for-the-badge" alt="Combinatorial Optimisation"> &nbsp;
-<img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-365A7A?style=for-the-badge" alt="Mixed-Integer Linear Programming"> &nbsp;
-<img src="https://img.shields.io/badge/Stochastic_Optimisation-365A7A?style=for-the-badge" alt="Stochastic Optimisation"> &nbsp;
-<img src="https://img.shields.io/badge/Multi--objective_Optimisation-365A7A?style=for-the-badge" alt="Multi-objective Optimisation">
+
+<img src="https://img.shields.io/badge/Mixed--Integer_Linear_Programming-MILP-2F6DB3?style=flat" alt="Mixed-Integer Linear Programming">
+<img src="https://img.shields.io/badge/Stochastic_Optimisation-Scenarios-287D8E?style=flat" alt="Stochastic Optimisation">
+<img src="https://img.shields.io/badge/Multi--objective_Optimisation-Pareto-6A5ACD?style=flat" alt="Multi-objective Optimisation">
 
 <p align="left">
   <a href="https://www.gams.com/" target="_blank">
@@ -65,8 +65,3 @@ The code published here showcases my programming, mathematical reasoning and pro
 
 ---
 
-<p align="center">
-  <a href="https://portfolio.asevillasastre.com"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:asevillasastre@gmail.com">Email</a>
-</p>
