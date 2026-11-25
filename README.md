@@ -20,3 +20,4 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 
 #### Development and Documentation
 <div align="left"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.latex-project.org/"><img src="https://cdn.simpleicons.org/latex/008080" alt="LaTeX" width="40" height="40"/></a></div>
+
