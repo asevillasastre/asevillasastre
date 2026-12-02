@@ -21,7 +21,12 @@ The code showcased here is intended to demonstrate my own programming, mathemati
 </div>
 
 #### GIS and Remote Sensing
-<div align="left"><a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" alt="QGIS" width="40" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.arcgis.com/"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" alt="ArcGIS" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://earthengine.google.com/"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" alt="Google Earth Engine" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" alt="LEOWorks — ESA" width="40" height="40"/></a></div>
+<div align="left">
+  <a href="https://qgis.org/"><img src="https://raw.githubusercontent.com/qgis/QGIS/master/images/icons/qgis_icon.svg" alt="QGIS" width="40" height="40"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.arcgis.com/"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcGIS%20logo.png" alt="ArcGIS" height="40"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://earthengine.google.com/"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/google-earth-engine/default.svg" alt="Google Earth Engine" height="40"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.esa.int/SPECIALS/Eduspace_EN/SEMHA60P0WF_0.html"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESA_logo_simple.svg" alt="LEOWorks — ESA" width="40" height="40"/></a>
+</div>
 
 #### Development and Documentation
 <div align="left"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="40"/></a>&nbsp;&nbsp;&nbsp; <a href="https://www.latex-project.org/"><img src="https://cdn.simpleicons.org/latex/008080" alt="LaTeX" width="40" height="40"/></a></div>
